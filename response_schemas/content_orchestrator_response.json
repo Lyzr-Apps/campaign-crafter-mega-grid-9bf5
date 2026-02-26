@@ -1,0 +1,90 @@
+{
+  "agent_name": "Content Orchestrator",
+  "agent_id": "69a019d68b888baee3576cc4",
+  "description": "Coordinates the content generation workflow \u2014 routes campaign briefs to sub-agents, manages iterative refinement requests, and aggregates brainstormed topics, drafts, and optimized posts into a unified output",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "topics": [
+      {
+        "topic_number": "number",
+        "title": "string",
+        "hook": "string",
+        "description": "string",
+        "themes": [
+          "string"
+        ]
+      }
+    ],
+    "drafts": [
+      {
+        "topic_title": "string",
+        "draft_number": "number",
+        "post_text": "string",
+        "hashtags": [
+          "string"
+        ],
+        "call_to_action": "string",
+        "character_count": "number",
+        "platform": "string"
+      }
+    ],
+    "optimized_posts": [
+      {
+        "original_topic": "string",
+        "post_text": "string",
+        "hashtags": [
+          "string"
+        ],
+        "call_to_action": "string",
+        "character_count": "number",
+        "platform": "string",
+        "optimization_notes": "string",
+        "tone_applied": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "topics": [
+      {
+        "topic_number": 0,
+        "title": "sample string",
+        "hook": "sample string",
+        "description": "sample string",
+        "themes": [
+          "sample string"
+        ]
+      }
+    ],
+    "drafts": [
+      {
+        "topic_title": "sample string",
+        "draft_number": 0,
+        "post_text": "sample string",
+        "hashtags": [
+          "sample string"
+        ],
+        "call_to_action": "sample string",
+        "character_count": 0,
+        "platform": "sample string"
+      }
+    ],
+    "optimized_posts": [
+      {
+        "original_topic": "sample string",
+        "post_text": "sample string",
+        "hashtags": [
+          "sample string"
+        ],
+        "call_to_action": "sample string",
+        "character_count": 0,
+        "platform": "sample string",
+        "optimization_notes": "sample string",
+        "tone_applied": "sample string"
+      }
+    ],
+    "summary": "sample string"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Campaign Brief",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Content Orchestrator",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "topic_agent",
+      "type": "Agent",
+      "label": "Topic Brainstorm Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "draft_agent",
+      "type": "Agent",
+      "label": "Draft Writer Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "optimization_agent",
+      "type": "Agent",
+      "label": "Optimization Agent",
+      "nodeCategory": "agent"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "manager_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "topic_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "draft_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "optimization_agent"
+    }
+  ],
+  "agents": {
+    "manager_agent": {
+      "agent_id": "69a019d68b888baee3576cc4",
+      "name": "Content Orchestrator",
+      "role": "Content Generation Workflow Coordinator",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "is_manager": true,
+      "managed_agents": [
+        "69a019ac9f922f4da1a06b8f",
+        "69a019ac9f922f4da1a06b91",
+        "69a019c1a2c9d4f61dfacffb"
+      ]
+    },
+    "topic_agent": {
+      "agent_id": "69a019ac9f922f4da1a06b8f",
+      "name": "Topic Brainstorm Agent",
+      "role": "Creative Content Strategist",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "is_manager": false
+    },
+    "draft_agent": {
+      "agent_id": "69a019ac9f922f4da1a06b91",
+      "name": "Draft Writer Agent",
+      "role": "Social Media Content Writer",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "is_manager": false
+    },
+    "optimization_agent": {
+      "agent_id": "69a019c1a2c9d4f61dfacffb",
+      "name": "Optimization Agent",
+      "role": "Content Optimization Specialist",
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "is_manager": false
+    }
+  }
+}

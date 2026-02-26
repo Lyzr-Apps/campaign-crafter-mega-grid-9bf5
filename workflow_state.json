@@ -1,0 +1,42 @@
+{
+  "agents": {
+    "Content Orchestrator": {
+      "agent_id": "69a019d68b888baee3576cc4",
+      "is_manager": true,
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_agents": [
+        "69a019ac9f922f4da1a06b8f",
+        "69a019ac9f922f4da1a06b91",
+        "69a019c1a2c9d4f61dfacffb"
+      ]
+    },
+    "Topic Brainstorm Agent": {
+      "agent_id": "69a019ac9f922f4da1a06b8f",
+      "is_manager": false,
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "Draft Writer Agent": {
+      "agent_id": "69a019ac9f922f4da1a06b91",
+      "is_manager": false,
+      "provider": "openai",
+      "model": "gpt-4.1"
+    },
+    "Optimization Agent": {
+      "agent_id": "69a019c1a2c9d4f61dfacffb",
+      "is_manager": false,
+      "provider": "anthropic",
+      "model": "claude-sonnet-4-5"
+    }
+  },
+  "manager_agent_id": "69a019d68b888baee3576cc4",
+  "all_agent_ids": [
+    "69a019ac9f922f4da1a06b8f",
+    "69a019ac9f922f4da1a06b91",
+    "69a019c1a2c9d4f61dfacffb",
+    "69a019d68b888baee3576cc4"
+  ],
+  "pattern": "manager-subagent",
+  "created_at": "2026-02-26"
+}
